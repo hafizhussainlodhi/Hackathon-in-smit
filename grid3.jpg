@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)https://www.hiringmine.com/miners -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="google-site-verification" content="8O05ivyUQMSuHnsCMtNG8BfVU5QCfmxmNKSiw4rn-wI">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://www.hiringmine.com/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://www.hiringmine.com/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://www.hiringmine.com/favicon-16x16.png">
+  <link rel="manifest" href="https://www.hiringmine.com/site.webmanifest">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>Hiring Mine - Connect Employers and Job Seekers</title>
+  <meta name="title" content="Hiring Mine - Connect Employers and Job Seekers">
+  <meta name="description" content="Hiring Mine connects employers and job seekers, where employers are the source of resources and job seekers can find and apply for their targeted jobs.">
+  <meta name="keywords" content="job search, hiring, recruitment, employment, career, resume checker, job posting">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.hiringmine.com/">
+  <meta property="og:title" content="Hiring Mine - Connect Employers and Job Seekers">
+  <meta property="og:description" content="Hiring Mine connects employers and job seekers, where employers are the source of resources and job seekers can find and apply for their targeted jobs.">
+  <meta property="og:image" content="https://www.hiringmine.com/og-hiring-mine.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hiring Mine - Job Search Platform">
+  <meta property="og:site_name" content="Hiring Mine">
+
+
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.hiringmine.com/">
+  <meta property="twitter:title" content="Hiring Mine - Connect Employers and Job Seekers">
+  <meta property="twitter:description" content="Hiring Mine connects employers and job seekers, where employers are the source of resources and job seekers can find and apply for their targeted jobs.">
+  <meta property="twitter:image" content="https://www.hiringmine.com/og-hiring-mine.png">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://www.hiringmine.com/">
+  <script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2274521100116758" crossorigin="anonymous"></script>
+  <script type="module" crossorigin="" src="./grid3_files/index-a563c543.js.download"></script>
+  <link rel="stylesheet" href="./grid3_files/index-f52eca46.css">
+<style type="text/css">.lf-progress {
+  -webkit-appearance: none;
+  -moz-apperance: none;
+  width: 100%;
+  /* margin: 0 10px; */
+  height: 4px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.lf-progress:focus {
+  outline: none;
+  border: none;
+}
+.lf-progress::-moz-range-track {
+  cursor: pointer;
+  background: none;
+  border: none;
+  outline: none;
+}
+.lf-progress::-webkit-slider-thumb {
+  -webkit-appearance: none !important;
+  height: 13px;
+  width: 13px;
+  border: 0;
+  border-radius: 50%;
+  background: #0fccce;
+  cursor: pointer;
+}
+.lf-progress::-moz-range-thumb {
+  -moz-appearance: none !important;
+  height: 13px;
+  width: 13px;
+  border: 0;
+  border-radius: 50%;
+  background: #0fccce;
+  cursor: pointer;
+}
+.lf-progress::-ms-track {
+  width: 100%;
+  height: 3px;
+  cursor: pointer;
+  background: transparent;
+  border-color: transparent;
+  color: transparent;
+}
+.lf-progress::-ms-fill-lower {
+  background: #ccc;
+  border-radius: 3px;
+}
+.lf-progress::-ms-fill-upper {
+  background: #ccc;
+  border-radius: 3px;
+}
+.lf-progress::-ms-thumb {
+  border: 0;
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  background: #0fccce;
+  cursor: pointer;
+}
+.lf-progress:focus::-ms-fill-lower {
+  background: #ccc;
+}
+.lf-progress:focus::-ms-fill-upper {
+  background: #ccc;
+}
+.lf-player-container :focus {
+  outline: 0;
+}
+.lf-popover {
+  position: relative;
+}
+
+.lf-popover-content {
+  display: inline-block;
+  position: absolute;
+  opacity: 1;
+  visibility: visible;
+  transform: translate(0, -10px);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);
+  transition: all 0.3s cubic-bezier(0.75, -0.02, 0.2, 0.97);
+}
+
+.lf-popover-content.hidden {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(0, 0px);
+}
+
+.lf-player-btn-container {
+  display: flex;
+  align-items: center;
+}
+.lf-player-btn {
+  cursor: pointer;
+  fill: #999;
+  width: 14px;
+}
+
+.lf-player-btn.active {
+  fill: #555;
+}
+
+.lf-popover {
+  position: relative;
+}
+
+.lf-popover-content {
+  display: inline-block;
+  position: absolute;
+  background-color: #ffffff;
+  opacity: 1;
+
+  transform: translate(0, -10px);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);
+  transition: all 0.3s cubic-bezier(0.75, -0.02, 0.2, 0.97);
+  padding: 10px;
+}
+
+.lf-popover-content.hidden {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(0, 0px);
+}
+
+.lf-arrow {
+  position: absolute;
+  z-index: -1;
+  content: '';
+  bottom: -9px;
+  border-style: solid;
+  border-width: 10px 10px 0px 10px;
+}
+
+.lf-left-align,
+.lf-left-align .lfarrow {
+  left: 0;
+  right: unset;
+}
+
+.lf-right-align,
+.lf-right-align .lf-arrow {
+  right: 0;
+  left: unset;
+}
+
+.lf-text-input {
+  border: 1px #ccc solid;
+  border-radius: 5px;
+  padding: 3px;
+  width: 60px;
+  margin: 0;
+}
+
+.lf-color-picker {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: 90px;
+}
+
+.lf-color-selectors {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lf-color-component {
+  display: flex;
+  flex-direction: row;
+  font-size: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.lf-color-component strong {
+  width: 40px;
+}
+
+.lf-color-component input[type='range'] {
+  margin: 0 0 0 10px;
+}
+
+.lf-color-component input[type='number'] {
+  width: 50px;
+  margin: 0 0 0 10px;
+}
+
+.lf-color-preview {
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 5px;
+}
+
+.lf-preview {
+  height: 60px;
+  width: 60px;
+}
+
+.lf-popover-snapshot {
+  width: 150px;
+}
+.lf-popover-snapshot h5 {
+  margin: 5px 0 10px 0;
+  font-size: 0.75rem;
+}
+.lf-popover-snapshot a {
+  display: block;
+  text-decoration: none;
+}
+.lf-popover-snapshot a:before {
+  content: '⥼';
+  margin-right: 5px;
+}
+.lf-popover-snapshot .lf-note {
+  display: block;
+  margin-top: 10px;
+  color: #999;
+}
+.lf-player-controls > div {
+  margin-right: 5px;
+  margin-left: 5px;
+}
+.lf-player-controls > div:first-child {
+  margin-left: 0px;
+}
+.lf-player-controls > div:last-child {
+  margin-right: 0px;
+}
+</style><style data-emotion="css" data-s=""></style><script src="./grid3_files/js" async=""></script><style id="googleidentityservice_button_styles" nonce="undefined">.qJTHM{-webkit-user-select:none;color:#202124;direction:ltr;-webkit-touch-callout:none;font-family:"Roboto-Regular",arial,sans-serif;-webkit-font-smoothing:antialiased;font-weight:400;margin:0;overflow:hidden;-webkit-text-size-adjust:100%}.ynRLnc{left:-9999px;position:absolute;top:-9999px}.L6cTce{display:none}.bltWBb{word-break:break-all}.hSRGPd{color:#1a73e8;cursor:pointer;font-weight:500;text-decoration:none}.Bz112c-W3lGp{height:16px;width:16px}.Bz112c-E3DyYd{height:20px;width:20px}.Bz112c-r9oPif{height:24px;width:24px}.Bz112c-u2z5K{height:36px;width:36px}.Bz112c-uaxL4e{-webkit-border-radius:10px;border-radius:10px}.LgbsSe-Bz112c{display:block}.S9gUrf-YoZ4jf,.S9gUrf-YoZ4jf *{border:none;margin:0;padding:0}.fFW7wc-ibnC6b>.aZ2wEe>div{border-color:#4285f4}.P1ekSe-ZMv3u>div:nth-child(1){background-color:#1a73e8!important}.P1ekSe-ZMv3u>div:nth-child(2),.P1ekSe-ZMv3u>div:nth-child(3){background-image:linear-gradient(to right,rgba(255,255,255,.7),rgba(255,255,255,.7)),linear-gradient(to right,#1a73e8,#1a73e8)!important}.haAclf{display:inline-block}.nsm7Bb-HzV7m-LgbsSe{-webkit-border-radius:4px;border-radius:4px;-webkit-box-sizing:border-box;box-sizing:border-box;-webkit-transition:background-color .218s,border-color .218s;transition:background-color .218s,border-color .218s;-webkit-user-select:none;-webkit-appearance:none;background-color:#fff;background-image:none;border:1px solid #dadce0;color:#3c4043;cursor:pointer;font-family:"Google Sans",arial,sans-serif;font-size:14px;height:40px;letter-spacing:0.25px;outline:none;overflow:hidden;padding:0 12px;position:relative;text-align:center;vertical-align:middle;white-space:nowrap;width:auto}@media screen and (-ms-high-contrast:active){.nsm7Bb-HzV7m-LgbsSe{border:2px solid windowText;color:windowText}}@media screen and (preferes-contrast:more){.nsm7Bb-HzV7m-LgbsSe{color:#000}}.nsm7Bb-HzV7m-LgbsSe.pSzOP-SxQuSe{font-size:14px;height:32px;letter-spacing:0.25px;padding:0 10px}.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe{font-size:11px;height:20px;letter-spacing:0.3px;padding:0 8px}.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe{padding:0;width:40px}.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe.pSzOP-SxQuSe{width:32px}.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe.purZT-SxQuSe{width:20px}.nsm7Bb-HzV7m-LgbsSe.JGcpL-RbRzK{-webkit-border-radius:20px;border-radius:20px}.nsm7Bb-HzV7m-LgbsSe.JGcpL-RbRzK.pSzOP-SxQuSe{-webkit-border-radius:16px;border-radius:16px}.nsm7Bb-HzV7m-LgbsSe.JGcpL-RbRzK.purZT-SxQuSe{-webkit-border-radius:10px;border-radius:10px}.nsm7Bb-HzV7m-LgbsSe.MFS4be-Ia7Qfc{border:none;color:#fff}.nsm7Bb-HzV7m-LgbsSe.MFS4be-v3pZbf-Ia7Qfc{background-color:#1a73e8}.nsm7Bb-HzV7m-LgbsSe.MFS4be-JaPV2b-Ia7Qfc{background-color:#202124;color:#e8eaed}@media screen and (prefers-contrast:more){.nsm7Bb-HzV7m-LgbsSe.MFS4be-JaPV2b-Ia7Qfc{color:#fff}}.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c{height:18px;margin-right:8px;min-width:18px;width:18px}.nsm7Bb-HzV7m-LgbsSe.pSzOP-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c{height:14px;min-width:14px;width:14px}.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c{height:10px;min-width:10px;width:10px}.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-Bz112c{margin-left:8px;margin-right:-4px}.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c{margin:0;padding:10px}.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe.pSzOP-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c{padding:8px}.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe.purZT-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c{padding:4px}.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf{-webkit-border-top-left-radius:3px;border-top-left-radius:3px;-webkit-border-bottom-left-radius:3px;border-bottom-left-radius:3px;display:-webkit-box;display:-webkit-flex;display:flex;justify-content:center;-webkit-align-items:center;align-items:center;background-color:#fff;height:36px;margin-left:-10px;margin-right:12px;min-width:36px;width:36px}.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf .nsm7Bb-HzV7m-LgbsSe-Bz112c,.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf .nsm7Bb-HzV7m-LgbsSe-Bz112c{margin:0;padding:0}.nsm7Bb-HzV7m-LgbsSe.pSzOP-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf{height:28px;margin-left:-8px;margin-right:10px;min-width:28px;width:28px}.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf{height:16px;margin-left:-6px;margin-right:8px;min-width:16px;width:16px}.nsm7Bb-HzV7m-LgbsSe.Bz112c-LgbsSe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf{-webkit-border-radius:3px;border-radius:3px;margin-left:2px;margin-right:0;padding:0}.nsm7Bb-HzV7m-LgbsSe.JGcpL-RbRzK .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf{-webkit-border-radius:18px;border-radius:18px}.nsm7Bb-HzV7m-LgbsSe.pSzOP-SxQuSe.JGcpL-RbRzK .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf{-webkit-border-radius:14px;border-radius:14px}.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe.JGcpL-RbRzK .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf{-webkit-border-radius:8px;border-radius:8px}.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-bN97Pc-sM5MNb{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-flex-direction:row;flex-direction:row;justify-content:space-between;-webkit-flex-wrap:nowrap;flex-wrap:nowrap;height:100%;position:relative;width:100%}.nsm7Bb-HzV7m-LgbsSe .oXtfBe-l4eHX{justify-content:center}.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-BPrWId{-webkit-flex-grow:1;flex-grow:1;font-family:"Google Sans",arial,sans-serif;font-weight:500;overflow:hidden;text-overflow:ellipsis;vertical-align:top}.nsm7Bb-HzV7m-LgbsSe.purZT-SxQuSe .nsm7Bb-HzV7m-LgbsSe-BPrWId{font-weight:300}.nsm7Bb-HzV7m-LgbsSe .oXtfBe-l4eHX .nsm7Bb-HzV7m-LgbsSe-BPrWId{-webkit-flex-grow:0;flex-grow:0}.nsm7Bb-HzV7m-LgbsSe .nsm7Bb-HzV7m-LgbsSe-MJoBVe{-webkit-transition:background-color .218s;transition:background-color .218s;bottom:0;left:0;position:absolute;right:0;top:0}.nsm7Bb-HzV7m-LgbsSe:hover,.nsm7Bb-HzV7m-LgbsSe:focus{-webkit-box-shadow:none;box-shadow:none;border-color:rgb(210,227,252);outline:none}.nsm7Bb-HzV7m-LgbsSe:focus-within{outline:2px solid #00639b;border-color:transparent}.nsm7Bb-HzV7m-LgbsSe:hover .nsm7Bb-HzV7m-LgbsSe-MJoBVe{background:rgba(66,133,244,.08)}.nsm7Bb-HzV7m-LgbsSe:active .nsm7Bb-HzV7m-LgbsSe-MJoBVe,.nsm7Bb-HzV7m-LgbsSe:focus .nsm7Bb-HzV7m-LgbsSe-MJoBVe{background:rgba(66,133,244,.1)}.nsm7Bb-HzV7m-LgbsSe.MFS4be-Ia7Qfc:hover .nsm7Bb-HzV7m-LgbsSe-MJoBVe{background:rgba(255,255,255,.24)}.nsm7Bb-HzV7m-LgbsSe.MFS4be-Ia7Qfc:active .nsm7Bb-HzV7m-LgbsSe-MJoBVe,.nsm7Bb-HzV7m-LgbsSe.MFS4be-Ia7Qfc:focus .nsm7Bb-HzV7m-LgbsSe-MJoBVe{background:rgba(255,255,255,.32)}.nsm7Bb-HzV7m-LgbsSe .n1UuX-DkfjY{-webkit-border-radius:50%;border-radius:50%;display:-webkit-box;display:-webkit-flex;display:flex;height:20px;margin-left:-4px;margin-right:8px;min-width:20px;width:20px}.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId{font-family:"Roboto";font-size:12px;text-align:left}.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .ssJRIf,.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff .fmcmS{overflow:hidden;text-overflow:ellipsis}.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;color:#5f6368;fill:#5f6368;font-size:11px;font-weight:400}.nsm7Bb-HzV7m-LgbsSe.jVeSEe.MFS4be-Ia7Qfc .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff{color:#e8eaed;fill:#e8eaed}@media screen and (prefers-contrast:more){.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff,.nsm7Bb-HzV7m-LgbsSe.jVeSEe.MFS4be-Ia7Qfc .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff{color:#000;fill:#000}}.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-BPrWId .K4efff .Bz112c{height:18px;margin:-3px -3px -3px 2px;min-width:18px;width:18px}.nsm7Bb-HzV7m-LgbsSe.jVeSEe .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf{-webkit-border-top-left-radius:0;border-top-left-radius:0;-webkit-border-bottom-left-radius:0;border-bottom-left-radius:0;-webkit-border-top-right-radius:3px;border-top-right-radius:3px;-webkit-border-bottom-right-radius:3px;border-bottom-right-radius:3px;margin-left:12px;margin-right:-10px}.nsm7Bb-HzV7m-LgbsSe.jVeSEe.JGcpL-RbRzK .nsm7Bb-HzV7m-LgbsSe-Bz112c-haAclf{-webkit-border-radius:18px;border-radius:18px}.L5Fo6c-sM5MNb{border:0;display:block;left:0;position:relative;top:0}.L5Fo6c-bF1uUb{-webkit-border-radius:4px;border-radius:4px;bottom:0;cursor:pointer;left:0;position:absolute;right:0;top:0}.L5Fo6c-bF1uUb:focus{border:none;outline:none}sentinel{}</style></head>
+
+<body>
+  <div id="root"><div class="transition-colors duration-1000 bg-app-gradient dark:bg-app-gradient-dark MuiBox-root css-0"><div><div class="MuiContainer-root MuiContainer-maxWidthLg _navbarWrapper_tl597_1 css-bhwtml"><div class="_logo__jobSearch_tl597_80 MuiBox-root css-0"><a href="https://www.hiringmine.com/"><img src="./grid3_files/Hiring Mine Logo-453a72d3.png" alt="logo"></a></div><div class="_navLink_tl597_24 MuiBox-root css-1warlm2"><div class="_navLink1_tl597_43 MuiBox-root css-0"><ul><li><a class="dark:text-white " href="https://www.hiringmine.com/miners">About Us</a></li><li><a class="dark:text-white " href="https://www.hiringmine.com/jobsearch">Jobs</a></li><li><a class="dark:text-white " href="https://www.hiringmine.com/miners">Mentorship</a></li><li><a class="dark:text-white " href="https://www.hiringmine.com/miners">Practice</a></li><li><a class="dark:text-white " href="https://www.hiringmine.com/login">Login</a></li><li><a class="dark:text-white " href="https://www.hiringmine.com/signup">Join Now</a></li><li><a class="dark:text-white _jobPostBtn_tl597_60" href="https://www.hiringmine.com/miners">Business</a></li><li><a class="dark:text-white " href="https://www.hiringmine.com/miners">More <svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium _jobPostBtn_tl597_60 css-vubbuv" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="ArrowDropDownIcon"><path d="m7 10 5 5 5-5z"></path></svg></a></li></ul></div></div><div class="MuiBox-root css-nuqfxk"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium dark:text-white css-vubbuv" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="MenuIcon"><path d="M3 18h18v-2H3zm0-5h18v-2H3zm0-7v2h18V6z"></path></svg></div><nav class="MuiBox-root css-0"></nav><div class="MuiBox-root css-1nc8pm5"><label class="MuiFormControlLabel-root MuiFormControlLabel-labelPlacementEnd css-1jaw3da"><span class="MuiSwitch-root MuiSwitch-sizeSmall css-bd5kbp"><span class="MuiButtonBase-root MuiSwitch-switchBase MuiSwitch-colorPrimary PrivateSwitchBase-root MuiSwitch-switchBase MuiSwitch-colorPrimary css-9o7mte"><input class="PrivateSwitchBase-input MuiSwitch-input css-1m9pwf3" type="checkbox"><span class="MuiSwitch-thumb css-19gndve"></span><span class="MuiTouchRipple-root css-w0pj6f"></span></span><span class="MuiSwitch-track css-1ju1kxc"></span></span></label></div></div><div class="MuiContainer-root MuiContainer-maxWidthLg css-1qsxih2"><div class="MuiBox-root css-1s8e17t"><h3 class="MuiTypography-root MuiTypography-h3 css-ng7hru"><div class="text-gray-700 dark:text-darkColor">Here's to the Talent</div>that never Stops</h3><img src="./grid3_files/Life-at-HiringMine-1b00974f.png" alt="Hiring Mine" class=""></div><div class="max-w-6xl mx-auto space-y-8 mb-[100px]"><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root p-6 shadow-lg bg-[#fff7e6] flex flex-col md:flex-row items-center dark:bg-darkCard transition-all duration-300 border css-1foycau"><div class="relative flex-shrink-0 MuiBox-root css-0"><img src="./grid3_files/sufiyan1-c9f319db.png" alt="Muhammad Sufiyan" class="w-44 h-44 md:w-56 md:h-56 rounded-lg shadow-md"></div><div class="MuiCardContent-root md:ml-6 text-center md:text-left css-1qw96cp"><h5 class="MuiTypography-root MuiTypography-h5 font-bold text-gray-700 text-[24px] dark:text-darkColor leading-snug css-5l5eud">Muhammad Sufiyan, <span class="font-normal text-[25px] text-primary500">(Founder &amp; CEO)</span></h5><br><p class="MuiTypography-root MuiTypography-body2 text-gray-600 mt-2 dark:text-darkColor css-68o8xu">From shaping stories through 3D animation to building platforms that shape careers — Muhammad Sufiyan is not your conventional tech founder. With over 12 years of experience in the animation and creative industry, he made a bold pivot into the world of software engineering in 2021, driven by an unshakable curiosity and passion for innovation.</p><br><p class="MuiTypography-root MuiTypography-body1 text-gray-600 dark:text-darkColor css-146fesf">Today, as the Founder &amp; CEO of HiringMine, he blends his creative roots with technical mastery to reimagine how hiring works in the modern world. With expertise in the MERN stack and a product mindset, he leads with a vision: to make talent discovery smarter, inclusive, and truly global.</p><br><p class="MuiTypography-root MuiTypography-body1 text-gray-600 dark:text-darkColor mt-2 css-146fesf">Under his leadership, HiringMine isn’t just another recruitment platform — it’s a mission to empower individuals, help recruiters hire better, and bring opportunity to those often overlooked.</p><br><p class="MuiTypography-root MuiTypography-body1 text-gray-600 dark:text-darkColor mt-2 text-[15px] css-146fesf">Built with ❤️ in Pakistan, for the world — and led by someone who’s never been afraid to start again and build bigger.</p></div></div><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root p-6 shadow-lg bg-[#e6fff7] flex flex-col lg:flex-row items-center lg:items-start dark:bg-darkCard transition-all duration-300 border css-tkbz2d"><div class="relative flex-shrink-0 MuiBox-root css-0"><img src="./grid3_files/Jaffar1-fffda049.png" alt="Jaffar Aman" class="w-44 h-44 md:w-56 md:h-56 rounded-lg shadow-md"></div><div class="MuiCardContent-root md:ml-6 text-center md:text-left css-1qw96cp"><h5 class="MuiTypography-root MuiTypography-h5 font-bold text-gray-700 dark:text-darkColor leading-snug css-5l5eud">Jaffar Aman, <span class="font-normal text-[25px] text-primary500">(Co-Founder &amp; CTO)</span></h5><br><p class="MuiTypography-root MuiTypography-body1 text-gray-600 dark:text-darkColor css-146fesf">Some build products. Others build people.</p><p class="MuiTypography-root MuiTypography-body1 text-gray-600 dark:text-darkColor css-146fesf">Jaffar Aman is doing both.</p><br><p class="MuiTypography-root MuiTypography-body1 text-gray-600 mt-2 dark:text-darkColor css-146fesf">As the technical mind behind HiringMine, Jaffar is redefining how hiring works in emerging markets. With a sharp eye for scalable systems and a deep belief in tech-for-good, he’s building AI-powered solutions that reduce noise, cut hiring time, and bring real structure to the messy world of recruitment.</p><br><p class="MuiTypography-root MuiTypography-body1 text-gray-600 mt-2 dark:text-darkColor css-146fesf">But Jaffar’s journey didn’t begin with startups. It began in classrooms — first as a student, then as a mentor. Today, as a Lead Trainer at SMIT, he’s helped over 1,500 learners launch their careers in tech. His mission? Empower the next generation of developers to not just write code — but create impact.</p><br><p class="MuiTypography-root MuiTypography-body1 text-gray-600 mt-2 dark:text-darkColor css-146fesf">Whether it’s building tools that pull job data from visuals, or leading teams through complex backend architectures, Jaffar brings clarity, purpose, and speed to everything he touches. He doesn’t just solve problems — he solves them at scale.</p><br><p class="MuiTypography-root MuiTypography-body1 text-gray-600 mt-2 dark:text-darkColor css-146fesf">At HiringMine, he’s not chasing trends. He’s engineering the future of hiring.</p></div></div></div><div class="py-12"><div class="container mx-auto px-4"><h1 class="text-gray-700 text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-[50px] dark:text-darkColor">Meet the <span class="text-primary500">Hiring Mine Team</span></h1><div class="grid gap-6 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-4 w-full"><div class="flex flex-col items-center justify-center p-4 rounded-lg transition-transform transform hover:scale-105 "><div class="relative w-32 h-32 rounded-full overflow-hidden mb-4"><img src="http://localhost:5173/src/assets/Images/sufiyan.png" alt="Muhammad Sufiyan" class="object-fit w-full h-full" style="object-fit: cover; object-position: center 0%;"></div><h3 class="sm:text-[12px] text-center md:text-lg font-semibold dark:text-white">Muhammad Sufiyan</h3><p class="text-gray-500 text-sm text-center">Founder &amp; CEO</p></div><div class="flex flex-col items-center justify-center p-4 rounded-lg transition-transform transform hover:scale-105 "><div class="relative w-32 h-32 rounded-full overflow-hidden mb-4"><img src="http://localhost:5173/src/assets/Images/jaffar.png" alt="Jaffar Aman" class="object-fit w-full h-full" style="object-fit: cover; object-position: center 0%;"></div><h3 class="sm:text-[12px] text-center md:text-lg font-semibold dark:text-white">Jaffar Aman</h3><p class="text-gray-500 text-sm text-center">Co-Founder &amp; CTO</p></div><div class="flex flex-col items-center justify-center p-4 rounded-lg transition-transform transform hover:scale-105 "><div class="relative w-32 h-32 rounded-full overflow-hidden mb-4"><img src="./grid3_files/1727343749985" alt="Muhammad Hasan" class="object-fit w-full h-full" style="object-fit: cover; object-position: center 0%;"></div><h3 class="sm:text-[12px] text-center md:text-lg font-semibold dark:text-white">Muhammad Hasan</h3><p class="text-gray-500 text-sm text-center">Mern Stack Developer</p></div><div class="flex flex-col items-center justify-center p-4 rounded-lg transition-transform transform hover:scale-105 "><div class="relative w-32 h-32 rounded-full overflow-hidden mb-4"><img src="./grid3_files/WhatsApp_Image_2025-05-19_at_4.03.25_PM_ex7ygl.jpg" alt="Ayan Sheikh" class="object-fit w-full h-full" style="object-fit: cover; object-position: center 0%;"></div><h3 class="sm:text-[12px] text-center md:text-lg font-semibold dark:text-white">Ayan Sheikh</h3><p class="text-gray-500 text-sm text-center">Mobile Application Developer</p></div></div></div></div><div class="MuiBox-root css-63cf4g"><h1 class="text-gray-700 text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-[50px] dark:text-darkColor">Culture at <span class="text-primary500">Hiring Mine</span></h1><div class="MuiBox-root css-1477o4l"><div class="MuiBox-root css-d0cmf5"></div><div class="MuiBox-root css-gix8yq"></div><div class="MuiBox-root css-8a6itj"></div><div class="MuiBox-root css-ei90gi"></div><div class="MuiBox-root css-1j207o5"></div><div class="MuiBox-root css-4h4rwn"></div><div class="MuiBox-root css-1fbq5wc"></div><div class="MuiBox-root css-17w8ohi"></div><div class="MuiBox-root css-1bfjx4g"></div></div></div></div><div class="_footerWrapper_1wzfb_297 MuiBox-root css-0"><div class="MuiContainer-root MuiContainer-maxWidthLg css-rv69l8"><div class="MuiGrid-root MuiGrid-container css-1pamzhx"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-4 css-19egsyp"><div class="MuiBox-root css-0"><div class="MuiBox-root css-0"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAAAbCAYAAACuo2fFAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAUoSURBVHgB7Vv9dSI5DBf37v/bDuKtYNkOJhUcW8FNKgipAKgAUgFcBUkqgK1gcxUwHcBVoJMYeaMx8jBf3Cwkv/f0mPGHbGtkS7bMABGnUMTrYDB4BgNUdkQ/wyB5QeX3lPeJnu+J+PeR0jKoCeLhhAc05fErgMYxp74/qHdHP2uib5T+Su8pPWf0vKnB08vXEX2nuivoA3iMZUnZlVH+RvK2QXoCNRHw2ImgLwrU54kePyuHjGWuyvA4t1ADVP4pkG8KPeA36AAiHBckj6AGZPVyKolnVAoXBFHwqbxO5PcL0Z4o4XxWKMjH6YzVPcaXZRHKs5Z8u0InCgO5QEK8QnseGVwWJup5Jgo0IvPxmd+JePWeqjL3NVbRUD476APYnUmaqrS1zIq6fVloHnBBENNTMBm8aqIyzSxbQ36VxknlxqrOFvsy19iRwkg+L7NDaIEuePQBNHw4VH6GoVCFshXb6F82XSrMewW+Oboa7OiuRVGcoVAanFd7Re4Dv0OPwHxZZeKt/L5BfZ5tQ89D+GQl5b3z6D/Ohre50AJYdHQ1uI1EaA9vbVpwROMIn8aQ8R7arXpEgW+mbm9+E2yPmwifVNK3QTr7Orxc/1BpfgcRIonw4Fk7RxuTiCAmmM/6EHMs+l+Myv4T2n5JE5QeI2C+Wm0VjSV9LnmeeCxDedbgOmmEdyLld0adZaFf2B51FWZplK2rMD+wHEnNjxoKqqojmlbkVxXrkra2QdmpUqQCjxPtjwK+EzyNLYrSdLWtroMU2uOU4zf2D5ivOOmJ8k39B2s1y4huoRwzoRA8cRJohwTKx+NP0g8KD8dmcEO0guKRhiNaU/lPfSgMg23jCnKhPUN9cP1bsrED+uUzjizI/6KeU6M+t3sr1KR9r4jO4i1+0WOkKocEpvS7APucaYntHeAN0TeiO6ONRPEPFZ77znK9k7MjPQZHlFpO7wuoGRqAj7e7OGH8GjphWO9c4dnHYZgP1X2Uvnk44ZnA8Ud9oDoL9b4RU5BARWDc0V2pGE/pwZrE3zje9BRkOWjnALNC/lzhqI290cYfmG8YXFgXi35OFuT/aSnMLuZRE7N/oT1eOggqfg/eYzssy3StjDSeJAlUxySSfjAzJQrFOIQEeJXhIC89b4y2+QR41VBO/wTvsV2gJZvokYqv04dJarWN7RsyA1Mja6Y+8KScSyEkcGfks8k49fFiqBoyaGL2evNh/i9YK49lbu+hOkxHV/ySMoXS4I91MKGiZOdygMuQGe+fT9G1K4zl0E4w32Yfju7Ff3FQAWWOruYP1aDjTOd0gGPYBO+OiRXYk6QnitxVK4ycVFq7lRTyC0287CdQAVUc3RKFYuc2M9KXqp8PRr6D+AakFUQhNkHyUiaRj4N5GXn669pXGMYUTl+TqBKWaOrormRXZiqEP4CTW44bo0ydKxB1wf6THruDXDG8ojiVlxHNrl5hZPZ+JfrbyOa8WSTvJ1o6ujPpRxWF6NoBLoX0nWWTnSjKG5Xbg6kytNcOOkExmBU0CjE+Nfk34lHWL4P/UJV9Fv58TqHPl3jrP1L1hmDsKvxZkLRvbVP3OriJb8HWEJmSo9lWrI4os1PphTvZ0rfQrC3CbyAhA6Yb4cf53PcXzW8AVwz5QEmQfHT5GvP7tU4l8QX0s/gOH/iFwbML7UDcWBw73qmsjfwEPvA+gcWrjVXwBB9438Dj+y4xbPEC/9rygTMA80tFq4iJ2olSneuQ7Gpw1U5vDFjciWQdBEPfDf4DWwfdJime6YUAAAAASUVORK5CYII=" alt=""><p class="MuiTypography-root MuiTypography-body1 css-jus964">Built with ❤️ in Pakistan for the World.</p><p class="MuiTypography-root MuiTypography-body1 css-jus964">HiringMine bridges top talent and visionary companies through a smart, streamlined platform. Empowering candidates to shine, and employers to hire better — faster. Your next opportunity, powered by technology and trust.</p></div><div class="MuiBox-root css-y1gt6f"><p class="MuiTypography-root MuiTypography-body1 css-t2raqf">Follow us</p><div class="_footerLeftWrapper__socialIcon_1wzfb_307 MuiBox-root css-0"><a href="https://www.facebook.com/HiringMine" target="_blank"><img src="./grid3_files/FacebookIcon-d00bcd86.svg" alt=""></a><a href="https://whatsapp.com/channel/0029Va8SvCbGE56k75RMTJ0C" target="_blank"><img src="./grid3_files/WhatsAppIcon-21b9cb15.svg" alt=""></a><a href="https://www.instagram.com/hiring_mine/" target="_blank"><img src="./grid3_files/IstagramIcon-cd882890.svg" alt=""></a><a href="https://www.linkedin.com/company/hiringmine-platform/" target="_blank"><img src="./grid3_files/LinkedinIcon-95a0c942.svg" alt=""></a></div></div></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-8 css-efwuvd"><div class="_footerRightWrapper_1wzfb_330 MuiBox-root css-ppu1li"><ul><li>Contact Us</li><li> <svg width="14" height="12" viewBox="0 0 14 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.6666 1.99984C13.6666 1.2665 13.0666 0.666504 12.3333 0.666504H1.66659C0.933252 0.666504 0.333252 1.2665 0.333252 1.99984V9.99984C0.333252 10.7332 0.933252 11.3332 1.66659 11.3332H12.3333C13.0666 11.3332 13.6666 10.7332 13.6666 9.99984V1.99984ZM12.3333 1.99984L6.99992 5.33317L1.66659 1.99984H12.3333ZM12.3333 9.99984H1.66659V3.33317L6.99992 6.6665L12.3333 3.33317V9.99984Z" fill="white"></path></svg><a href="mailto:portal.hiringmine@gmail.com">portal.hiringmine@gmail.com</a></li><li><a href="https://www.hiringmine.com/miners">Life at HiringMine</a></li><li><a href="https://www.hiringmine.com/about-hiringmine">About HiringMine</a></li></ul></div></div></div></div><div class="absolute bottom-0 py-2 !flex justify-center items-center w-full flex-col border-t MuiBox-root css-0"><div class="flex gap-5 MuiBox-root css-0"><p class="MuiTypography-root MuiTypography-body1 text-white cursor-pointer hover:underline css-9l3uo3">Privacy Policy</p><p class="MuiTypography-root MuiTypography-body1 text-white cursor-pointer hover:underline css-9l3uo3">Terms and Condition</p></div><p class="MuiTypography-root MuiTypography-body1 text-white text-center css-9l3uo3">Copyright Hiringmine 2025. All Rights Reserved</p></div></div></div><div class="Toastify"></div></div></div>
+  
+
+
+<script src="./grid3_files/client" async="" defer=""></script><div role="presentation" class="MuiDrawer-root MuiDrawer-modal MuiModal-root MuiModal-hidden css-1mniy19" aria-hidden="true"><div aria-hidden="true" class="MuiBackdrop-root MuiModal-backdrop css-919eu4" style="opacity: 0; visibility: hidden;"></div><div tabindex="-1" data-testid="sentinelStart"></div><div class="MuiPaper-root MuiPaper-elevation MuiPaper-elevation16 MuiDrawer-paper MuiDrawer-paperAnchorLeft dark:bg-darkCard css-wf16b5" tabindex="-1" style="visibility: hidden; transform: translateX(0px);"><div class="MuiBox-root css-1umnjqz"><div class="_logo_tl597_8 MuiBox-root css-fzwid6"><a href="https://www.hiringmine.com/"><img src="./grid3_files/Hiring Mine Logo-453a72d3.png" alt="logo"></a></div><div class="_navLinkMobile_tl597_210 MuiBox-root css-0"><ul class="MuiBox-root css-baov8r"><li><a class="dark:text-white" href="https://www.hiringmine.com/about-us">About Us</a></li><li><a class="dark:text-white" href="https://www.hiringmine.com/peoplesearch">People</a></li><li><a class="dark:text-white" href="https://www.hiringmine.com/jobsearch">Jobs</a></li><li><a class="dark:text-white" href="https://www.hiringmine.com/resume-checker">Resume Checker</a></li><li><a class="dark:text-white" href="https://www.hiringmine.com/login">Login</a></li><li><a class="dark:text-white" href="https://www.hiringmine.com/signup">Join</a></li><li><a class="_jobPostBtn_tl597_60" href="https://www.hiringmine.com/login">Employee / Post Job</a></li></ul></div></div></div><div tabindex="-1" data-testid="sentinelEnd"></div></div></body></html>
